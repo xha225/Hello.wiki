@@ -1,1 +1,1 @@
-- [x] https://github.com/xha225/Hello/issues/10
+- [] https://github.com/xha225/Hello/issues/10
